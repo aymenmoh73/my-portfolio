@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Shop - Electronics</title>
+    <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+    <header>
+        <h1><a href="../index.html" style="color: white; text-decoration: none;">E-Shop</a></h1>
+        <input id="search" type="text" placeholder="Search products..." />
+        <div class="cart" onclick="toggleCart()">
+            🛒 Cart: <span id="cart-count">0</span> items — <span id="cart-total">0</span>
+        </div>
+    </header>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <h3>Total: $<span id="modal-cart-total">0</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <section class="products" id="product-list">
+        <div>
+            <img src="dell.jpg" alt="">
+            <h3>Dell XPS 15</h3>
+            <p>Price: 85,000</p>
+            <p>RAM: 16GB</p>
+            <p>Storage: 512GB SSD</p>
+            <p class="cart" onclick="addToCart('Dell XPS 15', 85000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="sam tv.jpg" alt="">
+            <h3>Samsung 55" Smart TV</h3>
+            <p>Price: 45,000</p>
+            <p>Resolution: 4K UHD</p>
+            <p>Brand: New</p>
+            <p class="cart" onclick="addToCart('Samsung 55 Smart TV', 45000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="headph.jpg" alt="">
+            <h3>Sony WH-1000XM5</h3>
+            <p>Price: 15,000</p>
+            <p>Type: Wireless</p>
+            <p>Noise Cancelling: Yes</p>
+            <p class="cart" onclick="addToCart('Sony WH-1000XM5', 15000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="camera.jpg" alt="">
+            <h3>Canon EOS R6</h3>
+            <p>Price: 120,000</p>
+            <p>Megapixels: 20MP</p>
+            <p>Type: Mirrorless</p>
+            <p class="cart" onclick="addToCart('Canon EOS R6', 120000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="ipad.jpg" alt="">
+            <h3>iPad Pro 12.9"</h3>
+            <p>Price: 65,000</p>
+            <p>Storage: 256GB</p>
+            <p>Brand: New</p>
+            <p class="cart" onclick="addToCart('iPad Pro 12.9', 65000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="watch.jpg" alt="">
+            <h3>Apple Watch Series 9</h3>
+            <p>Price: 22,000</p>
+            <p>Size: 45mm</p>
+            <p>GPS + Cellular</p>
+            <p class="cart" onclick="addToCart('Apple Watch Series 9', 22000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="speaker.jpg" alt="">
+            <h3>JBL Charge 5</h3>
+            <p>Price: 8,500</p>
+            <p>Type: Bluetooth Speaker</p>
+            <p>Waterproof: Yes</p>
+            <p class="cart" onclick="addToCart('JBL Charge 5', 8500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="keys.jpg" alt="">
+            <h3>Logitech MX Keys</h3>
+            <p>Price: 5,500</p>
+            <p>Type: Wireless</p>
+            <p>Backlit: Yes</p>
+            <p class="cart" onclick="addToCart('Logitech MX Keys', 5500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="mouse.jpg" alt="">
+            <h3>Logitech MX Master 3</h3>
+            <p>Price: 4,500</p>
+            <p>Type: Wireless</p>
+            <p>Ergonomic: Yes</p>
+            <p class="cart" onclick="addToCart('Logitech MX Master 3', 4500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="printer.jpg" alt="">
+            <h3>HP LaserJet Pro</h3>
+            <p>Price: 18,000</p>
+            <p class="cart" onclick="addToCart('HP LaserJet Pro', 18000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="router.jpg" alt="">
+            <h3>TP-Link WiFi 6 Router</h3>
+            <p>Price: 7,500</p>
+            <p>Speed: AX3000</p>
+            <p>Dual Band</p>
+            <p class="cart" onclick="addToCart('TP-Link WiFi 6 Router', 7500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="cam.jpg" alt="">
+            <h3>Logitech C920</h3>
+            <p>Price: 3,500</p>
+            <p>Resolution: 1080p</p>
+            <p>Brand: New</p>
+            <p class="cart" onclick="addToCart('Logitech C920', 3500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="mic.jpg" alt="">
+            <h3>Blue Yeti USB Mic</h3>
+            <p>Price: 6,500</p>
+            <p>Type: Condenser</p>
+            <p>USB Connection</p>
+            <p class="cart" onclick="addToCart('Blue Yeti USB Mic', 6500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="ps5.jpg" alt="">
+            <h3>PS5</h3>
+            <p>Price: 80,000</p>
+            <p>Storeg: 1TB</p>
+            <p class="cart" onclick="addToCart('PS5', 28000)">Add to cart</p>
+        </div>
+    </section>
+
+    <script src="../app.js"></script>
+</body>
+</html>

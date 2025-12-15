@@ -1,0 +1,68 @@
+body{
+    background-color: brown;
+}
+.box{
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 100px;
+    padding-top: 20px;
+    width: 400px;
+    height: 200px;
+    text-align: center;
+    background-color: white;
+    transition: transform 0.5s, background-color 0.5s ease;
+    border-radius: 10px;
+}
+.box:hover{
+    transform: scale(1.3);
+    background-color: khaki;
+}
+.card ,.social{
+    width: 600px;
+    height: 80px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 50px;
+    text-align: center;
+    background-color: white;
+    transition: transform 0.5s ease;
+    display: none;
+}
+.card:target, .social:target{
+    display: block;
+}
+
+.card:hover{
+    transform: skew(20deg) scale(1.2);
+    background-color: aqua;
+}
+.box1{
+    display: flex;
+    justify-content: space-around;
+
+}
+.social:hover{
+    transform: skew(20deg) scale(1.2);
+    background-color: aqua;
+}
+h1::after{
+    content: url(/5290058.png);
+}
+h1::before{
+    content: url(/5290058.png);
+}
+a{
+    background-color: purple;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+a:visited{
+    color: coral;
+}
+a:hover{
+    color: white;
+}
+a:active{
+    color: blue;
+}

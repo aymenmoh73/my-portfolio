@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Shop</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>E-Shop</h1>
+        <input id="search" type="text" placeholder="Search products..." />
+        <div class="cart" onclick="toggleCart()">
+            🛒 Cart: <span id="cart-count">0</span> items — <span id="cart-total">0</span>
+        </div>
+    </header>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <h3>Total: <span id="modal-cart-total">0</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <section class="products body sub" id="product-list">
+        <div>
+            <h2>Phone</h2>
+            <a href="phone/index.html"><img src="phone1.jpg" alt=""></a>
+        </div>
+        <div>
+            <h2>Books</h2>
+            <a href="book/index.html"><img src="book.png" alt=""></a>
+        </div>
+        <div>
+            <h2>Electronics</h2>
+            <a href="electronics/index.html"><img src="electronics.jpg" alt=""></a>
+        </div>
+        <div>
+            <h2>Car</h2>
+            <a href="car/index.html"><img src="car.jpg" alt=""></a>
+        </div>
+        <div>
+            <h2>Fashion</h2>
+            <a href="fashion/index.html"><img src="fashion.png" alt=""></a>
+        </div>
+        <div>
+            <h2>Furniture</h2>
+            <a href="furniture/index.html"><img src="furniture.jpg" alt=""></a>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

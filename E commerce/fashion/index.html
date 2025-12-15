@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Shop - Fashion</title>
+    <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+    <header>
+        <h1><a href="../index.html" style="color: white; text-decoration: none;">E-Shop</a></h1>
+        <input id="search" type="text" placeholder="Search products..." />
+        <div class="cart" onclick="toggleCart()">
+            🛒 Cart: <span id="cart-count">0</span> items — <span id="cart-total">0</span>
+        </div>
+    </header>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+                <h3>Total: <span id="modal-cart-total">0</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <section class="products" id="product-list">
+        <div>
+            <img src="nike.jpg" alt="">
+            <h3>Nike Air Max</h3>
+            <p>Price: 8,500</p>
+            <p>Size: 42</p>
+            <p>Color: Black/White</p>
+            <p class="cart" onclick="addToCart('Nike Air Max', 8500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="adidas.jpg" alt="">
+            <h3>Adidas Ultraboost</h3>
+            <p>Price: 9,000</p>
+            <p>Size: 43</p>
+            <p>Color: Grey</p>
+            <p class="cart" onclick="addToCart('Adidas Ultraboost', 9000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="levi.jpg" alt="">
+            <h3>Levi's 501 Jeans</h3>
+            <p>Price: 4,500</p>
+            <p>Size: 32</p>
+            <p>Color: Blue</p>
+            <p class="cart" onclick="addToCart('Levis 501 Jeans', 4500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="polo.jpg" alt="">
+            <h3>Ralph Lauren Polo Shirt</h3>
+            <p>Price: 3,500</p>
+            <p>Size: L</p>
+            <p>Color: Navy</p>
+            <p class="cart" onclick="addToCart('Ralph Lauren Polo Shirt', 3500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="Tommy.jpg" alt="">
+            <h3>Tommy Hilfiger Jacket</h3>
+            <p>Price: 12,000</p>
+            <p>Size: M</p>
+            <p>Color: Black</p>
+            <p class="cart" onclick="addToCart('Tommy Hilfiger Jacket', 12000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="ray.jpg" alt="">
+            <h3>Ray-Ban Sunglasses</h3>
+            <p>Price: 6,500</p>
+            <p>Model: Aviator</p>
+            <p>UV Protection</p>
+            <p class="cart" onclick="addToCart('Ray-Ban Sunglasses', 6500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="Gucci Belt.jpg" alt="">
+            <h3>Gucci Belt</h3>
+            <p>Price: 18,000</p>
+            <p>Size: 85cm</p>
+            <p>Material: Leather</p>
+            <p class="cart" onclick="addToCart('Gucci Belt', 18000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="backpack.jpg" alt="">
+            <h3>North Face Backpack</h3>
+            <p>Price: 5,500</p>
+            <p>Capacity: 30L</p>
+            <p>Color: Black</p>
+            <p class="cart" onclick="addToCart('North Face Backpack', 5500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="puma.jpg" alt="">
+            <h3>Puma Track Suit</h3>
+            <p>Price: 6,000</p>
+            <p>Size: L</p>
+            <p>Color: Black/Red</p>
+            <p class="cart" onclick="addToCart('Puma Track Suit', 6000)">Add to cart</p>
+        </div>
+        <div>
+            <img src="cc.jpg" alt="">
+            <h3>Converse Chuck Taylor</h3>
+            <p>Price: 3,500</p>
+            <p>Size: 42</p>
+            <p>Color: White</p>
+            <p class="cart" onclick="addToCart('Converse Chuck Taylor', 3500)">Add to cart</p>
+        </div>
+        <div>
+            <img src="zara.jpg" alt="">
+            <h3>Zara Dress Shirt</h3>
+            <p>Price: 2,800</p>
+            <p>Size: M</p>
+            <p>Color: White</p>
+            <p class="cart" onclick="addToCart('Zara Dress Shirt', 2800)">Add to cart</p>
+        </div>
+        <div>
+            <img src="hm.jpg" alt="">
+            <h3>H&M Hoodie</h3>
+            <p>Price: 2,200</p>
+            <p>Size: L</p>
+            <p>Color: Grey</p>
+            <p class="cart" onclick="addToCart('H&M Hoodie', 2200)">Add to cart</p>
+        </div>
+    </section>
+
+    <script src="../app.js"></script>
+</body>
+</html>

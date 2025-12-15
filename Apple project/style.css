@@ -1,0 +1,312 @@
+        body{
+      margin: 0;
+    }
+       .home{
+        width: 100%;
+       font-family:sans-serif;
+       background:white;
+       display:flex;
+       justify-content:center;
+      gap:20px;
+      padding: 10px;
+      top: 0;
+      align-items: center;
+      position: fixed;
+    }
+    .home a{
+      color:black;
+      text-decoration:none;
+      font-size:14px;
+    }
+    .home a:hover{
+        font-size: 16px;
+    }
+        .body1{
+        background-image: url(hero_iphone_family__fuz5j2v5xx6y_large_2x.jpg);
+        text-align: center;
+        width: 100%;
+        height: 100vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        text-align: center;
+        margin-top: 50px;
+    }
+    .h1-1{
+        font-size: 50px;
+    }
+    .h3-1{
+        font-size: 30px;
+    }
+    .link-1, .link-2, .link-3, .link-4{
+        display: inline-block;
+        font-size: 30px;
+        border-radius: 50px;
+        transition: background-color 0.3s;
+    }
+    .learn-1{
+        background-color: blue;
+        color: white;
+        width: 70px;
+        height: 30px;
+        border-radius: 50px;
+        padding: 12px 24px;
+        text-decoration: none;
+    }
+    .shop-1 {
+        width: 70px;
+        height: 30px;
+        border-radius: 50px;
+        padding: 12px 24px;
+        background-color: white;
+        border: 1px blue solid;
+        text-decoration: none;
+    }
+    .color-1, .color-2, .color-3, .color-4 {
+         font-size: 20px;
+         background: linear-gradient(to right, blue, red, green);
+         background-clip: text;
+         color: transparent; 
+         display: inline-block;
+        }
+    .learn-1:hover{
+        background-color: rgb(71, 71, 255);
+    }
+    .shop-1:hover{
+        background-color: rgb(71, 71, 255);
+    }
+    .shop-1:active{
+        background-color: rgb(0, 0, 150);
+        color: white;
+    }
+    .learn-1:active{
+        background-color: rgb(0, 0, 150);
+    }
+    .body-2{
+        background-image: url(hero_macbook_air_avail__fpm99qgohx2e_small_2x.jpg);
+        text-align: center;
+        width: 100%;
+        height: 100vh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+     .h1-2{
+        font-size: 40px;
+    }
+    .h3-2{
+        font-size: 30px;
+    }
+    .learn-2{
+        background-color: blue;
+        color: white;
+        width: 70px;
+        height: 30px;
+        border-radius: 50px;
+        padding: 12px 24px;
+        text-decoration: none;
+    }
+    .buy-2 {
+        width: 70px;
+        height: 30px;
+        border-radius: 50px;
+        padding: 12px 24px;
+        background-color: white;
+        border: 1px blue solid;
+        text-decoration: none;
+    }
+    .buy-2:hover{
+        background-color: rgb(71, 71, 255);
+    }
+    .body-3{
+            display: flex;
+            gap: 2%;
+            margin: 15px;
+        }
+        .ipad-3{
+            background-image: url(promo_ipad_air__bfbxzvw65c02_large_2x.jpg);
+            width: 49%;
+            height: 100vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+        }
+        .pro-4{
+            background-image: url(promo_macbookpro_announce__gdf98j6tj2ie_large_2x.jpg);
+            width: 49%;
+            height: 100vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center; 
+        }
+        .h1-3 {
+            font-size: 40px;
+        }
+        .h3-3{
+            font-size: 30px;
+        }
+        .h1-4{
+            font-size: 40px;
+            color: white;
+        }
+        .h3-4{
+            font-size: 30px;
+            color: white;
+        }
+        .learn-3, .learn-4{
+            background-color: blue;
+            color: white;
+            width: 50px;
+            height: 20px;
+            border-radius: 50px;
+            padding: 12px 24px;
+            text-decoration: none;
+        }
+        .buy-3, .buy-4 {
+            width: 50px;
+            height: 20px;
+            border-radius: 50px;
+            padding: 12px 24px;
+            background-color: white;
+            border: 1px blue solid;
+            text-decoration: none;
+        }
+       .learn-3:hover, .learn-4:hover{
+            background-color: rgb(71, 71, 255);
+        }
+        .buy-3:hover, .buy-4:hover{
+            background-color: rgb(71, 71, 255);
+        }
+        .buy-3:active, .buy-4:active{
+            background-color: rgb(0, 0, 150);
+            color: white;
+         }
+        .learn-3:active, .learn-4:active{
+            background-color: rgb(0, 0, 150);
+        }
+        .body-5{
+            display: flex;
+            gap: 2%;
+        }
+        .watch-5{
+            background-image: url(promo_apple_watch_series_10_avail_lte__c70y29goir42_large_2x.jpg);
+            width: 49%;
+            height: 100vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+        }
+        .airpod-6{
+            background-image: url(promo_airpods_pro_2_avail__vkitqi3okwie_large_2x.jpg);
+            width: 49%;
+            height: 100vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+        }
+        .h1-6{
+            color: white;
+        }
+        .h3-6{
+            color: white;
+        }
+        .link-5, .link-6{
+            display: inline-block;
+            font-size: 20px;
+            border-radius: 50px;
+            transition: backgroung-color 0.3s;
+        }
+        .learn-5, .learn-6{
+            background-color: blue;
+            color: white;
+            width: 50px;
+            height: 20px;
+            border-radius: 50px;
+            padding: 12px 24px;
+            text-decoration: none;
+        }
+        .buy-5, .buy-6 {
+            width: 50px;
+            height: 20px;
+            border-radius: 50px;
+            padding: 12px 24px;
+            background-color: white;
+            border: 1px blue solid;
+            text-decoration: none;
+        }
+        .learn-5:hover, .learn-6:hover{
+            background-color: rgb(71, 71, 255);
+        }
+        .buy-5:hover, .buy-6:hover{
+            background-color: rgb(71, 71, 255);
+        }
+        .buy-5:active, .buy-6:active{
+            background-color: rgb(0, 0, 150);
+            color: white;
+         }
+        .learn-5:active, .learn-6:active{
+            background-color: rgb(0, 0, 150);
+        }
+        .box-7{
+            display: flex;
+            gap: 2%;
+        }
+        .trade-7{
+            background-image: url(promo_iphone_tradein__bugw15ka691e_large_2x.jpg);
+            width: 49%;
+            height: 100vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+        }
+        .card-8{
+            background-image: url(promo_apple_card__5cm7draujpey_large_2x.jpg);
+            width: 49%;
+            height: 100vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+        }
+        .link-7, .link-8{
+            display: inline-block;
+            font-size: 20px;
+            border-radius: 50px;
+            transition: backgroung-color 0.3s;
+        }
+        .learn-7, .learn-8{
+            background-color: blue;
+            color: white;
+            width: 50px;
+            height: 20px;
+            border-radius: 50px;
+            padding: 12px 24px;
+            text-decoration: none;
+        }
+        .buy-8 {
+            width: 50px;
+            height: 20px;
+            border-radius: 50px;
+            padding: 12px 24px;
+            background-color: white;
+            border: 1px blue solid;
+            text-decoration: none;
+        }
+        .learn-7:hover, .learn-8:hover{
+            background-color: rgb(71, 71, 255);
+        }
+        .buy-8:hover{
+            background-color: rgb(71, 71, 255);
+        }
+        .buy-8:active{
+            background-color: rgb(0, 0, 150);
+            color: white;
+         }
+        .learn-7:active, .learn-8:active{
+            background-color: rgb(0, 0, 150);
+        }

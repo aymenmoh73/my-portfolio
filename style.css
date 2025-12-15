@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+.home{
+    width: 100%;
+    height: 50px;
+    background-color: gray;
+    color: black;
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    font-size: 25px;
+    padding-top: 10px;
+    padding-right: 20px;
+    position: fixed;
+    opacity: 0.7;
+    z-index: 1;
+}
+.box-1{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(270deg, blue, red, green, grey, yellow);
+    background-size: 800% 800%;
+    animation: moveGradient 15s ease infinite;
+    display: flex;
+    align-items: center;
+    padding-right: 50px;
+}
+ @keyframes moveGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    font-size: 30px;
+}
+.work{
+    width: 100%;
+    height: 100vh;
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.img1{
+    margin-top: 30px;
+    width: 400px;
+    height: 200px;
+}
+.cert{
+    width: 6000px;
+    height: 80vh;
+    display: flex;
+    gap: 30px;
+    margin-bottom: 10vh;
+    background-color: grey;
+}
+@keyframes slide{
+    0%{ transform: translateX(0);}
+    100%{ transform: translateX(-3000px);}
+}
+.middle{
+    position: relative;
+    animation: slide 10s linear infinite;
+    gap: 30px;
+    animation-delay: 2s;
+}
+.middle:hover{
+    animation-play-state: paused;
+}
+img{
+    width: 600px;
+    height: 100%;
+    gap: 30px;
+}
+.left, .right{
+    background-color: black;
+    width: 7%;
+    height: 80vh;
+    position: absolute;
+    opacity: 0.5;
+}
+.left{
+    left: 0;
+    z-index: 1;
+}
+.right{
+    right: 0;
+    z-index: 1;
+}
+.contact{
+    width: 100%;
+    height: 60vh;
+    background-color: darkblue;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+}
+.add{
+    color: white;
+    font-size: 25px;
+}
